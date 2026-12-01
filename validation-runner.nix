@@ -77,6 +77,7 @@ writeShellApplication {
     run_test TestWebKitWebView /webkit/WebKitWebView/page-visibility
     run_test TestWebKitWebView /webkit/WebKitWebView/is-audio-muted
     run_test TestWebKitWebView /webkit/WebKitWebView/autoplay-policy
+    run_test TestWebKitWebView /webkit/WebKitWebView/domparser-microtasks
     run_test TestUIClient /webkit/WebKitWebView/usermedia-permission-requests
     exit "$status"
   '';
